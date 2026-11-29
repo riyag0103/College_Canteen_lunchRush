@@ -31,9 +31,9 @@ data_issues:
     true_levels: null
 tracking:
   experiment_name: MP002_Canteen_Demand_Forecasting
-  best_run_id: 741a40ff7b8c42d6a0467931bea30515
+  best_run_id: bed261e422d4455baf8d1694f4e981bf
   registered_model_name: canteen_demand_model
-  champion_version: 3
+  champion_version: 2
 monitoring:
   psi:
     students_on_campus: 0.011159535492653298
@@ -49,5 +49,5 @@ monitoring:
     Hostel: 23.614124953457388
   worst_served_group: B-Block
   mae_v1_on_check: 35.7382236535609
-  mae_v2_on_check: 31.040295505017124
+  mae_v2_on_check: 31.040295505017145
   decision: promote
