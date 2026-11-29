@@ -44,10 +44,9 @@ The project provides three datasets:
 |---|---|---|
 | 1 | [Riya Gupta] | [S24CSEU2850] |
 | 2 | [Lavanya Sharma] | [S24CSEU2833] |
-| 3 | [Arpit Raj Chaudhry] | [S24CSEU2849] |
+| 3 | [Arpit Raj] | [S24CSEU2849] |
 | 4 | [Himanshu Saini] | [S24CEU2197] |
-| 6| [Gunjarajendrarohini
-] | [S24CSEU2844] |
+| 6| [Gunja Rajendra Rohini] | [S24CSEU2844] |
 
 ## Technology Stack
 
