@@ -42,10 +42,12 @@ The project provides three datasets:
 
 | S. No. | Name | Enrolment Number |
 |---|---|---|
-| 1 | [Member 1] | [Enrolment Number] |
-| 2 | [Member 2] | [Enrolment Number] |
-| 3 | [Member 3] | [Enrolment Number] |
-| 4 | [Member 4] | [Enrolment Number] |
+| 1 | [Riya Gupta] | [S24CSEU2850] |
+| 2 | [Lavanya Sharma] | [S24CSEU2833] |
+| 3 | [Arpit Raj Chaudhry] | [S24CSEU2849] |
+| 4 | [Himanshu Saini] | [S24CEU2197] |
+| 6| [Gunjarajendrarohini
+] | [S24CSEU2844] |
 
 ## Technology Stack
 
