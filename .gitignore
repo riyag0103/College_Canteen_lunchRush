@@ -1,6 +1,35 @@
-.venv/
+# Python
 __pycache__/
 *.py[cod]
+*.pyo
 .pytest_cache/
 .coverage
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local MLflow tracking data
+mlruns/
+mlflow_local.db
+mlflow_local.db-shm
+mlflow_local.db-wal
+
+# Local database backups
+mlflow.db.backup
+
+# Local environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Local utility scripts
 check_registry.py
+
+# Temporary champion exports and backups
+models/champion_candidate_*/
+models/.champion_mlflow_model_backup/

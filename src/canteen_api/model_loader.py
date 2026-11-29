@@ -1,15 +1,10 @@
-import mlflow
 import mlflow.pyfunc
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
-mlflow.set_tracking_uri(
-    f"sqlite:///{(PROJECT_ROOT / 'mlflow.db').as_posix()}"
-)
+MODEL_PATH = PROJECT_ROOT / "models" / "champion_mlflow_model"
 
-MODEL_URI = "models:/canteen_demand_model@champion"
-
-model = mlflow.pyfunc.load_model(MODEL_URI)
+model = mlflow.pyfunc.load_model(str(MODEL_PATH))
 
 print("Champion model loaded successfully!")
